@@ -1,4 +1,4 @@
-<h1><img src='https://htmlgo.org/Docs/Logo/htmlgo-logo_256_no-background.png' style='width:32px' /> HtmlGo! <img src='https://htmlgo.org/Docs/Logo/htmlgo-logo_256_no-background.png' style='width:32px' /></h1>
+<h1>HtmlGo!</h1>
 
 The interpreter that lets you 'program' in HTML! Now you can finally join the fun and proudly say you're an HTML programmer (sort of)!
 
