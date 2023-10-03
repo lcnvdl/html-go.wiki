@@ -38,7 +38,7 @@ Make sure to replace "/path/to/app.html" with the actual path and name of your a
 And that's it! With these simple steps, you'll be able to run your Html application and see the results in action.
 
 ### Server mode
-![WebApiExample1](./Docs/screenshot_webapi_example1.png)
+![WebApiExample1](https://htmlgo.org/Docs/screenshot_webapi_example1.png)
 
 You can use `HtmlGo` as a WebAPI server:
 
@@ -54,7 +54,7 @@ You can add the `--swagger` parameter to enable Swagger UI:
 htmlgo-server /path/to/app.html --swagger
 ```
 
-![SwaggerUI](./Docs/screenshot_swagger.png)
+![SwaggerUI](https://htmlgo.org/Docs/screenshot_swagger.png)
 
 ## Getting Started for Users
 Before you can start using `HtmlGo` to compile and execute applications, you'll need to perform a simple setup process. This involves downloading the `HtmlGo` package, extracting it to a directory, and configuring your system's environment variables. Follow the steps below to get started:
