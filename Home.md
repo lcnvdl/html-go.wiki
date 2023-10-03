@@ -1,18 +1,10 @@
-<h1><img src='./Docs/Logo/htmlgo-logo_256_no-background.png' style='width:32px' /> HtmlGo! <img src='./Docs/Logo/htmlgo-logo_256_no-background.png' style='width:32px' /></h1>
-
-[![Tests](https://github.com/lcnvdl/html-go/actions/workflows/build.yml/badge.svg)](https://github.com/lcnvdl/html-go/actions/workflows/build.yml)
-~
-[![Release Notes](https://img.shields.io/github/release/lcnvdl/html-go)](https://github.com/lcnvdl/html-go/releases)
-[![Release Date](https://img.shields.io/github/release-date/lcnvdl/html-go)](https://github.com/lcnvdl/html-go/releases)
-[![Downloads](https://img.shields.io/github/downloads/lcnvdl/html-go/total)](https://github.com/lcnvdl/html-go/releases)
-~
-[![Twitter](https://img.shields.io/twitter/url/https/twitter.com/acodearla.svg?style=social&label=Follow%20%40ACodearla)](https://twitter.com/acodearla)
+<h1><img src='https://htmlgo.org/Docs/Logo/htmlgo-logo_256_no-background.png' style='width:32px' /> HtmlGo! <img src='https://htmlgo.org/Docs/Logo/htmlgo-logo_256_no-background.png' style='width:32px' /></h1>
 
 The interpreter that lets you 'program' in HTML! Now you can finally join the fun and proudly say you're an HTML programmer (sort of)!
 
 ¡El intérprete que te permite 'programar' en HTML! Ahora puedes unirte a la diversión y decir con orgullo que eres un programador de HTML (más o menos)!
 
-![Screenshot1](./Docs/screenshot_1.png)
+![Screenshot1](https://htmlgo.org/Docs/screenshot_1.png)
 
 ## What is HtmlGo?
 `HtmlGo` allows you to compile and execute applications in a whole new way. Say goodbye to boring lines of code and embrace a more visual and developer-friendly approach. With `HtmlGo`, all you have to do is write your code in .html files and let its interpreter, developed in NET 6.0, do the rest.
@@ -22,7 +14,6 @@ Yes, you heard it right, programming in HTML! But don't worry, it's not like the
 The `HtmlGo` interpreter reads your .html file and executes the instructions you've created.
 
 Want to be part of this new way of programming? Join the `HtmlGo` developer community and discover how this language can bring a fun and refreshing twist to your projects. Say goodbye to monotony and welcome a more visual, creative, and HTML-infused programming experience!
-
 
 ## What is HTML (HyperText __Machine__ Language)?
 The HTML (HyperText Machine Language) language is our new standard we've made to to create and structure applications inspired by HTML (HyperText Markup Language).
